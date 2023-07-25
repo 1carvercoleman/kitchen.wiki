@@ -1,4 +1,0 @@
-Locations
-
-- Pots
-- Pans
